@@ -1,0 +1,12 @@
+{
+  "name": "blob-img-to-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf": "node download-blob-pdfs.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
